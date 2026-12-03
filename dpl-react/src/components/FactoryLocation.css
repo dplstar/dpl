@@ -75,6 +75,11 @@
   font-size: 12px;
 }
 
+.factory-location__tooltip-meta {
+  display: grid;
+  gap: 2px;
+}
+
 .factory-location__legend {
   display: flex;
   flex-wrap: wrap;

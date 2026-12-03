@@ -41,7 +41,13 @@ export default function FactoryLocation() {
     return (
       <>
         <strong>{state.name}</strong>
-        <span className="india-map__tooltip-meta">{lines.length ? lines.join(' · ') : state.type}</span>
+        {lines.length ? (
+          <span className="india-map__tooltip-meta factory-location__tooltip-meta">
+            {lines.map((line) => <span key={line}>{line}</span>)}
+          </span>
+        ) : (
+          <span className="india-map__tooltip-meta">{state.type}</span>
+        )}
       </>
     )
   }

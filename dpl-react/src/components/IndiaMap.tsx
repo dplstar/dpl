@@ -212,7 +212,18 @@ export default function IndiaMap({
   const movePointer = useCallback((e: ReactPointerEvent) => {
     const box = wrapRef.current?.getBoundingClientRect();
     if (!box) return;
-    setPointer({ x: e.clientX - box.left, y: e.clientY - box.top });
+    const tooltipWidth = 220;
+    const tooltipHeight = 60;
+    setPointer({
+      x: Math.min(
+        Math.max(0, e.clientX - box.left),
+        Math.max(0, box.width - tooltipWidth - 14),
+      ),
+      y: Math.min(
+        Math.max(0, e.clientY - box.top),
+        Math.max(0, box.height - tooltipHeight - 12),
+      ),
+    });
   }, []);
 
   /** Arrow keys jump to the nearest state in that direction. */

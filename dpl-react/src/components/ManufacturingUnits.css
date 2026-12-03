@@ -5,11 +5,15 @@
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
   margin-top: 56px;
+  align-items: stretch;
 }
 
 .mfg-card {
   display: flex;
   flex-direction: column;
+  min-width: 0;
+  height: 100%;
+  box-sizing: border-box;
   padding: 24px 22px;
   background: #e8e4da;
   border: 1px solid var(--paper-line);
