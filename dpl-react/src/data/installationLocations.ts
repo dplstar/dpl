@@ -59,7 +59,7 @@ export const INSTALLATION_LOCATIONS = [
   // Single-location states / UTs
   { name: 'Chennai', state: 'TN', lat: 13.08, lng: 80.27 },
   { name: 'Kozhikode', state: 'KL', lat: 11.25, lng: 75.78 },
-  { name: 'Bhiwadi', state: 'RJ', lat: 28.21, lng: 76.84 },
+  { name: 'Bhiwadi', state: 'RJ', lat: 27.05, lng: 76.94 },
   { name: 'Kinnaur Kailas', state: 'HP', lat: 31.60, lng: 78.35 },
   { name: 'Nagaland', state: 'NL', lat: 25.67, lng: 94.11 },
   { name: 'Dadra & Nagar Haveli', state: 'DH', lat: 20.27, lng: 73.02 },
